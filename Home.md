@@ -1,0 +1,1 @@
+The poorest of the poor carry more than anyone can 
